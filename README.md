@@ -34,7 +34,7 @@ The requirement is to build a scraping system, with attached categorisation and 
 
 # The Task: Building and Enriching Our Restaurant Database
 
-Our app relies on a rich and accurate restaurant database. We currently collect most of this information manually from Google Maps, restaurant websites, and other sources. Your task is to show us how you would approach **gathering and structuring this data**, including menus and key attributes.
+Our app relies on a rich and accurate restaurant database. Here we show how you would approach **gathering and structuring this data**, including menus and key attributes.
 
 ## **Expected output per restaurant:**
 
